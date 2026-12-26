@@ -1,0 +1,9 @@
+{
+ "code": 23,
+ "name": "3.2",
+ "notes": "Mrežu lokacije sada možeš da skeniraš sa bilo kog mesta, preko računara koji je tamo: kartica Uređaji, Skeniraj preko računara. Na tom računaru prvo pokreni novu skriptu, kod ostaje isti. Skeniranje sa druge mreže više ne prikazuje uređaje lokacije kao da ne rade.",
+ "notes_en": "You can now scan a site's network from anywhere, through a computer that is there: Equipment tab, Scan through a computer. Run the new script on that computer first; the code stays the same. Scanning from another network no longer shows a site's devices as down.",
+ "file": "signalx-3.2.apk",
+ "size": 25830235,
+ "sha256": "24bf535c827e29eed54361ca57ddb4e512a8ea644059b2764fc9830ee9c423a1"
+}
